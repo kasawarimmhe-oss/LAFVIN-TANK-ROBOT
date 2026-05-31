@@ -1,0 +1,57 @@
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Arduino build output
+build/
+dist/
+*.o
+*.a
+*.so
+*.dll
+*.dylib
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+venv/
+ENV/
+.env
+
+# Compiled binaries
+*.elf
+*.hex
+*.bin
+
+# Generated documentation
+docs/_build/
+site/
+
+# Dependencies
+node_modules/
+.gradle/
+.maven/
+
+# Temporary files
+*.tmp
+*.bak
+*.log
+
+# Test coverage
+coverage/
+.coverage
+htmlcov/
+
+# OS specific
+.AppleDouble
+.LSOverride
+$RECYCLE.BIN/
+ehthumbs.db
